@@ -1,0 +1,27 @@
+# Java compilation and build output
+*.class
+**/target/
+**/build/
+**/out/
+
+# IDE and editor metadata
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.swp
+
+# Local environment files and secrets
+.env
+.env.*
+!.env.example

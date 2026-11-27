@@ -1,0 +1,18 @@
+package com.parkengine.exception;
+
+/** Stable, transport-independent codes for expected parking-domain failures. */
+public enum ParkingErrorCode {
+    INVALID_INPUT,
+    VEHICLE_ALREADY_PARKED,
+    NO_AVAILABLE_SPOT,
+    SPOT_UNAVAILABLE,
+    VEHICLE_NOT_COMPATIBLE_WITH_SPOT,
+    VEHICLE_NOT_OCCUPYING_SPOT,
+    RESOURCE_OWNERSHIP_VIOLATION,
+    TICKET_NOT_FOUND,
+    INVALID_TICKET_STATE,
+    PAYMENT_OUTCOME_PENDING,
+    SESSION_INTEGRITY_VIOLATION,
+    PRICING_CONFIGURATION_ERROR,
+    INTERNAL_ERROR
+}

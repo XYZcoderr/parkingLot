@@ -1,0 +1,17 @@
+# Direct javac output for the single-file application
+*.class
+
+# IDE and editor metadata
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# Operating-system and temporary files
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
